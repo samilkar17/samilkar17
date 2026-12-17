@@ -78,9 +78,11 @@ Soy ingeniero multimedia y especialista en inteligencia artificial. Construyo ap
 <h2 align="center">⚡ Stats ⚡</h2>
 <br>
 
-<div align=center>
-  <img width=350 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=samilkar17&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=330 src="https://github-readme-stats-salesp07.vercel.app/api?username=samilkar17&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
+<div align="center">
+  <a href="https://github.com/samilkar17?tab=overview"><img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/activity.svg" alt="GitHub contributions and recent activity"/></a>
+  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/consistency.svg" alt="Active days and longest streak in the displayed period"/>
+  <br/><br/>
+  <img width=250 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=samilkar17&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="Languages in public repositories" />
   <br/>
-  <img width=250 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=samilkar17&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
+  <sub>Languages in public repositories only</sub>
 </div>
