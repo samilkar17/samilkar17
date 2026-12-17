@@ -75,14 +75,12 @@ Soy ingeniero multimedia y especialista en inteligencia artificial. Construyo ap
 
 <hr/>
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
+<h2 align="center">⚡ GitHub Stats ⚡</h2>
 
-<div align="center">
-  <a href="https://github.com/samilkar17?tab=overview"><img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/activity.svg" alt="GitHub contributions and recent activity"/></a>
-  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/consistency.svg" alt="Active days and longest streak in the displayed period"/>
-  <br/><br/>
-  <img width=250 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=samilkar17&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="Languages in public repositories" />
-  <br/>
-  <sub>Languages in public repositories only</sub>
-</div>
+<p align="center">
+  <img width="704" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/languages.svg" alt="Source bytes across 11 public and private repositories, December 2026 · TypeScript 96.3%"/>
+</p>
+<p align="center">
+  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/activity.svg" alt="GitHub contributions and recent activity"/>
+  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/consistency.svg" alt="Active days and longest streak in the same period"/>
+</p>
