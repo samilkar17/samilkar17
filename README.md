@@ -1,54 +1,28 @@
-<h1 align="center">
-<img src="https://readme-typing-svg.demolab.com?font=Helvetica&weight=700&size=30&center=true&vCenter=true&width=700&height=70&pause=1000&color=25B9FF&random=false&width=535&lines=Hi+There!%F0%9F%91%8B;I'm+Sebastian+Murillo+Hurtado+%F0%9F%98%8A" alt="Typing SVG" />
-</h1>
-<h3 align="center">Multimedia Engineer and Artificial Intelligence Specialist</h3>
+# Sebastián Murillo · Full Stack Engineer
 
-<br/>
+**React · Next.js · TypeScript · Node.js · NestJS · IA aplicada**
 
-<div align="center">
+[Portafolio](https://sebastian-murillo.vercel.app/es) · [Portfolio in English](https://sebastian-murillo.vercel.app/en) · [LinkedIn](https://www.linkedin.com/in/sebastian-amilkar-murillo/) · [Correo](mailto:samilkar17@gmail.com)
 
-🌱 I’m currently learning **MongoDB and MERN Stack**
+Soy ingeniero multimedia y especialista en inteligencia artificial. Construyo aplicaciones web desde el modelo de datos y las APIs hasta la interfaz que usa el equipo en su día a día. Trabajo desde Jamundí, Colombia, y estoy disponible para trabajo remoto o presencial en Cali.
 
-💬 Ask me about **React.js, Next.js, Python and more**
+## Productos que he construido
 
-⚡ Fun fact **play video games and learn about technology**
-</div>
+- **TriForce CRM** — Desarrollé el sistema que centraliza más de **80.000 contratos energéticos** de **más de 60 oficinas**. Integré los servicios de Endesa y WhatsApp vía Twilio para dar seguimiento a los contratos y la postventa. Usé Next.js, Prisma y MongoDB.
+- **Aloqa** — Construí una plataforma de voz con IA para gestionar más de **1.000 leads**. Integré ElevenLabs y OpenAI en una aplicación Next.js con autenticación mediante Clerk.
+- **Triforce Mint / Rentab P&L** — Unifiqué cuentas bancarias y transacciones de distintas empresas para generar reportes de pérdidas y ganancias, IVA y rentabilidad. Implementé la extracción documental con IA, en validación operativa. Usé Next.js, NestJS, PostgreSQL y Prisma.
 
-<div align="center"> 
-  <a href="mailto:samilkar17@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-333333?style=for-the-badge&logo=gmail&logoColor=red" />
-  </a>
-  <a href="https://www.linkedin.com/in/sebastian-amilkar-murillo/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank" />
-  </a>
-  <a href="https://sebastian-murillo.vercel.app/en" target="_blank">
-     <img src="https://img.shields.io/badge/Portfolio-FF5722?style=for-the-badge&logo=todoist&logoColor=white" target="_blank" /> <!-- sqlite, safari, google-chrome are other good icon options -->
-  </a>
-</div>
+## Código público
 
-<hr/>
+[**Future World**](https://github.com/samilkar17/ecommerce-future-world) es una tienda que desarrollé con Next.js. Conecté el catálogo a la Storefront API de Shopify e integré un chatbot con OpenAI.
 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,redux,bootstrap,mui,html,css,vscode,github,figma,tailwind,git" />
-    <img src="https://skillicons.dev/icons?i=nodejs,python,javascript,typescript,express,firebase,mongodb,java,nextjs,mysql" /><br>
-</div>
+<details>
+<summary><strong>English profile</strong></summary>
 
-<br/>
-<hr/>
+I’m a full stack engineer based in Colombia with a background in multimedia engineering and a postgraduate specialization in AI. I build web applications with React, Next.js, TypeScript, Node.js and NestJS. I’m available for remote work or on-site roles in Cali.
 
-<h2 align="center">⚡ Stats ⚡</h2>
-<br>
+At Intercard Solutions, I built **TriForce CRM**, which manages over 80,000 energy contracts across more than 60 offices, and **Aloqa**, an AI voice platform for over 1,000 leads. For **Rentab P&L**, I built financial reporting across multiple companies and implemented AI document extraction, currently undergoing operational validation.
 
-<div align=center>
-  <img width=350 src="https://github-readme-streak-stats-salesp07.vercel.app/?user=samilkar17&count_private=true&theme=react&border_radius=10" alt="streak stats"/>
-  <img width=330 src="https://github-readme-stats-salesp07.vercel.app/api?username=samilkar17&count_private=true&show_icons=true&theme=react&rank_icon=github&border_radius=10" alt="readme stats" />
-  <br/>
-  <img width=250 align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=samilkar17&hide=HTML&langs_count=8&layout=compact&theme=react&border_radius=10&size_weight=0.5&count_weight=0.5&exclude_repo=github-readme-stats" alt="top langs" />
-</div>
+[Explore my portfolio](https://sebastian-murillo.vercel.app/en) · [Browse the Future World storefront code](https://github.com/samilkar17/ecommerce-future-world)
 
-
-
-
-
+</details>
