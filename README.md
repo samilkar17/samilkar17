@@ -1,20 +1,9 @@
 <h1 align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Helvetica&weight=700&size=30&center=true&vCenter=true&width=700&height=70&pause=1000&color=25B9FF&random=false&width=535&lines=Hi+There!%F0%9F%91%8B;I'm+Sebastian+Murillo+Hurtado+%F0%9F%98%8A" alt="Typing SVG" />
 </h1>
-<h3 align="center">Full Stack Engineer · Applied AI</h3>
-<p align="center">Multimedia Engineer and Artificial Intelligence Specialist</p>
-
-<div align="center">
-
-🚀 I build web apps with **React, Next.js, TypeScript, Node.js and NestJS**
-
-🤖 I connect business workflows with **OpenAI, ElevenLabs, Twilio and n8n**
-
-📍 Jamundí, Colombia · Available remotely or on-site in Cali
-
-🎮 Outside of work, I enjoy video games and exploring new tech.
-
-</div>
+<p align="center">
+  <img width="704" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/intro.svg" alt="Full Stack Engineer · Applied AI · Multimedia Engineer · Remote or Cali, Colombia"/>
+</p>
 
 <div align="center">
   <a href="mailto:samilkar17@gmail.com">
@@ -30,35 +19,29 @@
 
 <hr/>
 
-<h2 align="center">⚒️ Languages-Frameworks-Tools ⚒️</h2>
-<br/>
-<div align="center">
-    <img src="https://skillicons.dev/icons?i=react,nextjs,typescript,javascript,html,css,tailwind,redux,mui,bootstrap,figma" />
-    <br/>
-    <img src="https://skillicons.dev/icons?i=nodejs,nestjs,express,postgres,mysql,mongodb,prisma,supabase,azure,vercel,git" /><br>
-</div>
+<h2 align="center">⚒️ Languages, Frameworks &amp; Tools</h2>
 
-<br/>
-<hr/>
+<p align="center">
+  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/stack0.svg" alt="FRONTEND · React · Next.js · TypeScript · JavaScript · HTML · CSS · Tailwind · Redux · MUI"/>
+  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/stack1.svg" alt="BACKEND &amp; DATA · Node.js · NestJS · Express · Prisma · PostgreSQL · MySQL · MongoDB · Supabase"/>
+</p>
 
-<h2 align="center">🚀 Featured Projects 🚀</h2>
+<p align="center">
+  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/stack2.svg" alt="AI &amp; COMMUNICATIONS · OpenAI · ElevenLabs · Twilio · Voice agents · OCR · n8n automation"/>
+  <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/stack3.svg" alt="DESIGN &amp; DELIVERY · Figma · Bootstrap · Git · GitHub · Vercel · Azure"/>
+</p>
 
-<div align="center">
+<h2 align="center">🚀 Featured Projects</h2>
 
-**TriForce CRM** · 80,000+ energy contracts across 60+ offices<br/>
-Next.js · Prisma · MongoDB · Twilio
+<p align="center">
+  <a href="https://sebastian-murillo.vercel.app/en"><img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/project0.svg" alt="Aloqa · Built a voice platform to manage 1,000+ leads with AI agents."/></a>
+  <a href="https://sebastian-murillo.vercel.app/en"><img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/project1.svg" alt="TriForce CRM · Centralized 80,000+ contracts across more than 60 offices."/></a>
+</p>
 
-**Aloqa** · AI voice platform for 1,000+ leads<br/>
-Next.js · OpenAI · ElevenLabs · Clerk
-
-**Triforce Mint / Rentab P&L** · Multi-company financial reporting<br/>
-Next.js · NestJS · PostgreSQL · Prisma
-
-[![Future World](https://img.shields.io/badge/Future_World-View_Code-25B9FF?style=for-the-badge&logo=github)](https://github.com/samilkar17/ecommerce-future-world)
-
-Next.js storefront with Shopify and OpenAI
-
-</div>
+<p align="center">
+  <a href="https://sebastian-murillo.vercel.app/en"><img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/project2.svg" alt="Rentab P&amp;L · Consolidated transactions, VAT and profitability across companies."/></a>
+  <a href="https://github.com/samilkar17/ecommerce-future-world"><img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/project3.svg" alt="Future World · Connected a Shopify storefront to an OpenAI shopping assistant."/></a>
+</p>
 
 <details>
 <summary>🇨🇴 <strong>Perfil y proyectos en español</strong></summary>
@@ -78,7 +61,7 @@ Soy ingeniero multimedia y especialista en inteligencia artificial. Construyo ap
 <h2 align="center">⚡ GitHub Stats ⚡</h2>
 
 <p align="center">
-  <img width="704" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/languages.svg" alt="Source bytes across 11 public and private repositories, December 2026 · TypeScript 96.3%"/>
+  <img width="704" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/languages.svg" alt="Language distribution by source bytes across public and private repositories"/>
 </p>
 <p align="center">
   <img width="350" src="https://raw.githubusercontent.com/samilkar17/samilkar17/profile-cards/activity.svg" alt="GitHub contributions and recent activity"/>

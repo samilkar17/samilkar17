@@ -16,12 +16,22 @@ jobs:
           path: cards
       - run: python3 ../stats.py
         working-directory: cards
+      - name: Aggregate repository languages
+        id: languages
+        continue-on-error: true
+        working-directory: cards
+        env:
+          LANGUAGE_TOKEN: ${{ secrets.LANGUAGE_TOKEN }}
+        run: python3 ../languages.py
       - working-directory: cards
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add activity.svg consistency.svg
+          git add activity.svg consistency.svg languages.svg
           if ! git diff --cached --quiet; then
             git commit -m 'Refresh contribution cards'
             git push
           fi
+      - name: Report incomplete refresh
+        if: steps.languages.outcome == 'failure'
+        run: echo "::warning::Language snapshot unchanged. Check LANGUAGE_TOKEN."
